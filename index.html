@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel de Mohamed El Arbi EJJED — Ingénieur en électromécanique">
+  <title>Mohamed El Arbi EJJED — Ingénieur en électromécanique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <span> Vous êtes le Bienvenue dans Mon Site Web </span>
+  </div>
+</div>
+
+<main>
+
+<!-- HEADER -->
+<header id="top">
+  <div class="header-bg"></div>
+
+  <div class="top-bar">
+    <div class="visitor-badge">
+      <i class="fas fa-eye"></i>
+      <span id="visitor-count">0</span>
+      <span class="visitor-label" data-i18n="visitor-label">visiteurs</span>
+    </div>
+    <div class="top-actions">
+      <div class="language-selector">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-photo">
+      <img src="arbi.jpeg" alt="Mohamed El Arbi EJJED">
+    </div>
+    <div class="hero-text">
+      <p class="hero-tag">Ingénieur en électromécanique</p>
+      <h1>Mohamed El Arbi<br><span>EJJED</span></h1>
+      <p class="hero-sub">machines et équipements industriels  · diagnostic des pannes · maintenance industrielle</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-outline" data-i18n="contact-btn">Me contacter</a>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#about" data-i18n="about">À propos</a>
+    <a href="#education" data-i18n="education">Éducation</a>
+    <a href="#exp" data-i18n="exp">Expérience</a>
+    <a href="#skills" data-i18n="skills">Compétences</a>
+    <a href="#software" data-i18n="software">Logiciels</a>
+    <a href="#lang" data-i18n="lang">Langues</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact" data-i18n="contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="section-label">01</div>
+  <h2 data-i18n="about">À propos</h2>
+  <div class="about-content">
+    <p data-i18n="about-text">Ingénieur en électromécanique titulaire d’un Master Professionnel en Mécanique et Électronique des 
+Systèmes Automatisés, disposant d’une expérience en maintenance des équipements miniers, 
+notamment sur les concasseurs mobiles Sandvik et Terex. Doté de compétences confirmées en 
+diagnostic mécanique, hydraulique, électrique et électronique, avec une parfaite maîtrise du 
+logiciel CAT ET. Ses stages de fin d’études au sein d’organisations stratégiques (STEG, SNIM, 
+Toyota) lui ont permis de développer une double compétence en analyse de systèmes complexes 
+et en maintenance industrielle opérationnelle.</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+  <div class="section-label">02</div>
+  <h2 data-i18n="education">Éducation</h2>
+
+  <div class="timeline">
+    <div class="timeline-item card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-badge">Master</span>
+        <h3 data-i18n="master">Master Professionnel en électromécanique (2023-2025)</h3>
+        <p class="timeline-place"><i class="fas fa-map-marker-alt"></i> <span data-i18n="master-uni">Institut Supérieur des Sciences Appliquées et Technologie – Tunisie</span></p>
+        <p class="timeline-desc" data-i18n="master-desc">Spécialisation : Mecanique Electronique de systèmes Automatisés</p>
+      </div>
+    </div>
+
+    <div class="timeline-item card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-badge"> Licence </span>
+        <h3 data-i18n="license"> Licence maintenance industrielle (2020-2023) </h3>
+        <p class="timeline-place"><i class="fas fa-map-marker-alt"></i> <span data-i18n="license-uni">ISM-BTPU Aleg – Mauritanie</span></p>
+        <p class="timeline-desc" data-i18n="license-desc">Formation en maintenance industrielle, option : maintenance automobile </p>
+      </div>
+    </div>
+
+    <div class="timeline-item card">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-badge">Bac</span>
+        <h3 data-i18n="bac">Baccalauréat Scientifique - Mathématiques</h3>
+        <p class="timeline-place"><i class="fas fa-map-marker-alt"></i> <span data-i18n="bac-uni">Lycée d'Atar – Mauritanie</span></p>
+        <p class="timeline-desc" data-i18n="bac-desc">Fondations scientifiques solides</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="exp" class="section reveal">
+  <div class="section-label">03</div>
+  <h2 data-i18n="exp">Expériences Professionnelles</h2>
+
+  <div class="exp-grid">
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="MEPSI.jpg" alt="Logo MEPSI" class="company-logo">
+        <div>
+          <h3>MEPSI</h3>
+          <span class="exp-tag current-tag" data-i18n="current"> Ingénieur Électromécanique – Maintenance Industrielle & Minière </span>
+        </div>
+      </div>
+      <p data-i18n="ece-desc">Maintenance préventive et corrective des concasseurs mobiles Sandvik et Terex .</p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="STEG.jpg" alt="Logo STEG" class="company-logo">
+        <div>
+          <h3>STEG</h3>
+          <span class="exp-tag">du 01-02-2025 au 01-06-2025</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="cadg-project">Sujet : Conception et simulation d’un filtre auto-nettoyant pour améliorer la qualité de l’eau de mer entrant dans l’unité de dessalement.</span></p>
+      <p class="exp-tags-row" data-i18n="cadg-desc"> Sujet : Conception et simulation d’un filtre auto-nettoyant pour améliorer la qualité de l’eau de mer entrant dans l’unité de dessalement</p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="SIPA.jpg" alt="Logo SIPA" class="company-logo">
+        <div>
+          <h3>SIPA</h3>
+          <span class="exp-tag">2024 durée 1 mois</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="poly-project">Stage d’ingénieur</span></p>
+      <p class="exp-tags-row" data-i18n="poly-desc">Stage d’ingénieur d’observation et d’immersion professionnelle permettant de découvrir le métier d’ingénieur électromécanique</p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="SNIM.jpg" alt="Logo SNIM" class="company-logo">
+        <div>
+          <h3>SNIM</h3>
+          <span class="exp-tag">2023 durée 4 mois</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="bis-project"> Stage de Fin d’Etudes – Licence</span></p>
+      <p class="exp-tags-row" data-i18n="bis-desc">Sujet : Analyse des causes de défaillance des systèmes des freinage des véhicules légers et 
+        Lourds dans le parc  </p>
+    </div>
+
+    <div class="exp-card card">
+      <div class="exp-header">
+        <img src="TOYOTA.jpg" alt="Logo TOYOTA" class="company-logo">
+        <div>
+          <h3>CMDA-TOYOTA</h3>
+          <span class="exp-tag">2022 durée 2 mois</span>
+        </div>
+      </div>
+      <p><strong data-i18n="project-label">Projet :</strong> <span data-i18n="cdes-project">Stage Ouvrier en maintenance automobile </span></p>
+      <p class="exp-tags-row" data-i18n="cdes-desc">Intervention sur systèmes moteur, transmission, freinage, climatisation et électronique 
+        embarquée </p>
+    </div>
+
+  </div
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <div class="section-label">04</div>
+  <h2 data-i18n="skills">Compétences Principales</h2>
+  <div class="skills-grid">
+    <div class="skill-chip"><i class="fas fa-tools"></i> <span data-i18n="skill1">Maintenance des équipements miniers, notamment concasseurs mobiles Sandvik et Terex </span></div>
+    <div class="skill-chip"><i class="fas fa-cogs"></i> <span data-i18n="skill2">L’électromécanique industrielle et le moteur Caterpillar C9.3/span></div>
+
+    <div class="skill-chip"><i class="fas fa-check-circle"></i> <span data-i18n="skill6">Control technique</span></div>
+    <div class="skill-chip"><i class="fas fa-microchip"></i> <span data-i18n="skill7">Diagnostic logiciel : CAT ET (Caterpillar Electronic Technician), ThinkDiag (Véhicules légers)</span></div>
+    <div class="skill-chip"><i class="fas fa-industry"></i> <span data-i18n="skill8">Maintenance industrielle : GMAO, AMDEC, Pareto, Plan de maintenance préventive.</span></div>
+    <div class="skill-chip"><i class="fas fa-code"></i> <span data-i18n="skill9">Notions fondamentales en programmation (HTML, JavaScript et Python)</span></div>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+<section id="software" class="section reveal">
+  <div class="section-label">05</div>
+  <h2 data-i18n="software">Outils de Conception et logiciels d'ingénierie</h2>
+  <ul class="software-list">
+    <li class="software-item">
+      <i class="fas fa-cube"></i>
+      <span data-i18n="soft1">SolidWorks </span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-calculator"></i>
+      <span data-i18n="soft2"> Abaqus</span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-bolt"></i>
+      <span data-i18n="soft3"> Proteus</span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-laptop-code"></i>
+      <span data-i18n="soft4">Tia portal</span>
+    </li>
+    <li class="software-item">
+      <i class="fas fa-memory"></i>
+      <span data-i18n="soft6"> Arduino</span>
+    </li>
+  </ul>
+</section>
+
+<!-- LANGUES -->
+<section id="lang" class="section reveal">
+  <div class="section-label">06</div>
+  <h2 data-i18n="lang">Langues</h2>
+  <div class="lang-list">
+    <div class="language">
+      <div class="lang-header">
+        <p data-i18n="ar-text">🇸🇦 Arabe</p>
+        <span>82%</span>
+      </div>
+      <div class="bar"><div class="fill" data-width="82%"></div></div>
+    </div>
+    <div class="language">
+      <div class="lang-header">
+        <p data-i18n="fr-text">🇫🇷 Français</p>
+        <span>55%</span>
+      </div>
+      <div class="bar"><div class="fill" data-width="55%"></div></div>
+    </div>
+    <div class="language">
+      <div class="lang-header">
+        <p data-i18n="en-text">🇬🇧 Anglais</p>
+        <span>36%</span>
+      </div>
+      <div class="bar"><div class="fill" data-width="36%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <div class="section-label">07</div>
+  <h2>Projets industriels réalisables en électromécanique : maintenance, conception et optimisation</h2>
+  <div class="project-grid">
+    <div class="project-card card">
+      <div class="project-icon"><i class="fas fa-file-pdf"></i></div>
+      <h3>Projet 1</h3>
+      <p>Document technique / rapport de projet</p>
+      <a class="project-btn" href="Projet1.pdf" target="_blank">
+        <i class="fas fa-external-link-alt"></i> Ouvrir
+      </a>
+    </div>
+    <div class="project-card card">
+      <div class="project-icon"><i class="fas fa-file-pdf"></i></div>
+      <h3>Projet 2</h3>
+      <p>Document technique / rapport de projet</p>
+      <a class="project-btn" href="Project2.pdf" target="_blank">
+        <i class="fas fa-external-link-alt"></i> Ouvrir
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <div class="section-label">08</div>
+  <h2 data-i18n="contact">Parlez-moi! 💬</h2>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <div>
+          <span data-i18n="phone">Téléphone</span>
+          <strong>+222 49 56 74 59</strong>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <span data-i18n="email">Email</span>
+          <strong><a href="mailto:mohamedelarbi.ejjed@gmail.com">mohamedelarbi.ejjed@gmail.com</a></strong>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <span data-i18n="location">Localisation</span>
+          <strong>Noudhibou – Mauritanie</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="social">
+      <a href="https://wa.me/22249567459" target="_blank" class="social-link whatsapp" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span data-i18n="whatsapp">WhatsApp</span>
+      </a>
+      <!-- LinkedIn -->
+     <a href="https://www.linkedin.com/in/mohamed-el-arbi-ejjed-711a05240" target="_blank" class="social-link linkedin" title="LinkedIn">
+      <i class="fab fa-linkedin"></i>
+      <span data-i18n="linkedin">LinkedIn</span>
+     </a>
+
+     <!-- Facebook -->
+     <a href="https://www.facebook.com/share/1BEXtjngQq/?mibextid=wwXIfr" target="_blank" class="social-link facebook" title="Facebook">
+      <i class="fab fa-facebook"></i>
+       <span data-i18n="facebook">Facebook</span>
+     </a>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#top" class="back-top"><i class="fas fa-arrow-up"></i></a>
+  <p data-i18n="footer">© 2026 Arbi EJJED | Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
